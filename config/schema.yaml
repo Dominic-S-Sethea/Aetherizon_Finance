@@ -1,0 +1,24 @@
+# Canonical finance schema definition (mirror of finance/schema.py)
+# Defines the expected structure after data cleaning
+
+# transaction_id: Unique identifier for the transaction (e.g., Binance trade ID)
+# timestamp: The time of the transaction in UTC datetime format
+# symbol: The trading pair symbol (e.g., BTCUSDT)
+# side: The direction of the trade (BUY or SELL)
+# quantity: The amount of the base asset traded
+# price: The price per unit of the base asset
+# fee_amount: The amount of fees paid for the transaction
+# fee_currency: The currency in which the fees were paid
+# pnl_realized: The realized profit or loss from the transaction (optional, can be computed)
+# account: Identifier for the trading account (e.g., binance_testnet_main)
+
+transaction_id: str
+timestamp: datetime
+symbol: str
+side: str
+quantity: float
+price: float
+fee_amount: float
+fee_currency: str
+pnl_realized: float
+account: str
